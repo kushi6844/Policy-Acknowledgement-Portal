@@ -1,0 +1,3 @@
+INSERT INTO POLICY (NAME) VALUES ('Health Insurance');
+INSERT INTO POLICY (NAME) VALUES ('Car Insurance');
+INSERT INTO POLICY (NAME) VALUES ('Life Insurance');
